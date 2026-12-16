@@ -26,7 +26,7 @@
 
 | 阶段 | A · OpenCV | B · CoTracker3 |
 |---|---|---|
-| 01 环境配置 | ⏸ OpenCV / NumPy / SciPy | 🟡 基础环境检查完成；待安装 Python 3.11 / PyTorch / CoTracker3 |
+| 01 环境配置 | ⏸ OpenCV / NumPy / SciPy | 🟡 Python 3.11.18 与独立 .venv 已就绪；下一步安装 PyTorch 并检测 MPS |
 | 02 素材准备 | ✅ 已选片段 | ✅ 同一片段 |
 | 03 初始标注 | ⬜ 共用关键点及原始坐标 | ⬜ 共用关键点及原始坐标 |
 | 04 自动追踪 | ⬜ Lucas–Kanade 光流 | ⬜ 预训练点追踪 |
