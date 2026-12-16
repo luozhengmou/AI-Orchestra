@@ -26,7 +26,7 @@
 
 | 阶段 | A · OpenCV | B · CoTracker3 |
 |---|---|---|
-| 01 环境配置 | ⏸ OpenCV / NumPy / SciPy | 🟡 Python 3.11.18 / .venv / PyTorch 2.15.0 / torchvision 0.29.2 已就绪，MPS=True；CoTracker3 已安装且导入成功；下一步下载权重、运行官方演示 |
+| 01 环境配置 | ⏸ OpenCV / NumPy / SciPy | 🟡 CoTracker3 离线权重已下载（97.1 MB）；官方演示已输出 computed，推理阶段完成；可视化因 Matplotlib 3.11.2 移除 cm.get_cmap 失败，待修复并重新验证视频输出 |
 | 02 素材准备 | ✅ 已选片段 | ✅ 同一片段 |
 | 03 初始标注 | ⬜ 共用关键点及原始坐标 | ⬜ 共用关键点及原始坐标 |
 | 04 自动追踪 | ⬜ Lucas–Kanade 光流 | ⬜ 预训练点追踪 |
@@ -63,7 +63,8 @@
 
 ## 06 · 待解决问题
 
-- Mac 本地 PyTorch/MPS 兼容性及实际速度尚未测试。
+- Mac 本地 PyTorch 已识别 MPS；官方演示推理已返回，但实际推理设备、速度和输出质量尚未核实。
+- B01 阻塞：Matplotlib 3.11.2 与 CoTracker3 可视化接口不兼容；拟使用 3.10.x 版本修复，尚未验证。
 - 细长琴弓、运动模糊、遮挡与出画可能造成漂移。
 - 单目二维轨迹不等于可直接执行的三维机械臂轨迹。
 
