@@ -1,0 +1,39 @@
+{
+  "experiment": "C01 fixed-parameter holdout",
+  "status": "complete",
+  "planned_input_interval_s": [
+    0.0,
+    16.0
+  ],
+  "scored_interval_s": [
+    8.0,
+    16.0
+  ],
+  "ik_failure": null,
+  "ik_max_position_mm": 0.19710097098299387,
+  "ik_max_rotation_deg": 0.04473072237923461,
+  "fixed_params": {
+    "kp_scale": 2.8616207310486748,
+    "kd_scale": 0.3078408113395958,
+    "preview_s": 0.02239522339962885
+  },
+  "baseline": {
+    "frog_rms_mm": 51.60325663175475,
+    "tip_rms_mm": 58.327313255058016,
+    "frog_max_mm": 74.29946447261,
+    "tip_max_mm": 101.92188420084942,
+    "score_mm": 55.068010525877945,
+    "rows": 500
+  },
+  "fixed": {
+    "frog_rms_mm": 2.8822088990430315,
+    "tip_rms_mm": 3.9653296719540454,
+    "frog_max_mm": 4.477349874217851,
+    "tip_max_mm": 6.114194519255854,
+    "score_mm": 3.4663357847301826,
+    "rows": 500
+  },
+  "score_improvement_pct": 93.70535497536949,
+  "frog_improvement_pct": 94.41467634569904,
+  "note": "No optimization. Both runs start from the original home pose, use the original data alignment and the original model. Only the unseen interval after 8 s is scored. Trajectory logs include warm-up. This is within-performance generalization, not transfer to a new composition or robot."
+}

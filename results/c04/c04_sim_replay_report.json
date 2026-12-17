@@ -1,0 +1,51 @@
+{
+  "status": "simulation_replay_complete",
+  "independent_replay_without_mocap_or_IK": true,
+  "archive_format": "pass",
+  "duration_s": 16.00000000000201,
+  "holdout_score_mm": 3.466335784717849,
+  "holdout_samples": 500,
+  "modeled_command_position_bounds": "pass",
+  "modeled_actual_joint_limit_exceedance_steps": 0,
+  "max_command_waypoint_delta_rad": [
+    0.0281362473879061,
+    0.019461637255177466,
+    0.019219774048528704,
+    0.03780606744891135,
+    0.015270262669252688,
+    0.036727873596670846
+  ],
+  "peak_command_sampled_velocity_rad_s": [
+    1.6820317607315687,
+    1.166650861481017,
+    1.1428043175138214,
+    2.2213802804368044,
+    0.8866647956434619,
+    2.1974650293919837
+  ],
+  "peak_simulated_joint_velocity_rad_s": [
+    1.6807924783480839,
+    1.1812870742631214,
+    1.0968531816458695,
+    2.1216546118948103,
+    0.8539472462009102,
+    2.146964935355374
+  ],
+  "peak_simulated_joint_acceleration_rad_s2": [
+    26.79783741650789,
+    12.15699748028636,
+    27.626654703052633,
+    79.34331145116158,
+    18.617447208037316,
+    24.98087238188716
+  ],
+  "modeled_penetrating_contact_steps": 0,
+  "modeled_penetrating_contact_pairs": [],
+  "max_modeled_penetration_m": -0.0,
+  "limitations": [
+    "No actual robot or ROS2 controller connected.",
+    "No robot-specific real speed/acceleration limits tested; reported peaks only.",
+    "Collision screening limited to enabled geometries in Menagerie; bow and cello reference are collision-disabled.",
+    "Sampled velocity CSV is diagnostic, not a physical command or safety certification."
+  ]
+}

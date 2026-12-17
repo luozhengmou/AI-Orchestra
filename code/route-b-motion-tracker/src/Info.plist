@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>AI Orchestra Motion Tracker</string>
+<key>CFBundleDisplayName</key><string>AI Orchestra Motion Tracker</string>
+<key>CFBundleExecutable</key><string>MotionTracker</string>
+<key>CFBundleIdentifier</key><string>local.ai-orchestra.MotionTracker</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.0.1</string>
+<key>CFBundleVersion</key><string>2</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSDownloadsFolderUsageDescription</key><string>读取你选择的本地 MP4 并生成追踪预览。</string>
+<key>NSDocumentsFolderUsageDescription</key><string>读取已选择的视频或将追踪结果保存到你选择的目录。</string>
+</dict></plist>

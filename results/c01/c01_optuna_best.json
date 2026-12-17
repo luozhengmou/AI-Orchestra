@@ -1,0 +1,31 @@
+{
+  "experiment": "C01 Optuna simulation-only",
+  "seconds": 8.0,
+  "trials": 50,
+  "seed": 42,
+  "selection_metric": "RMS of frog and virtual-tip 3D errors combined",
+  "baseline": {
+    "frog_rms_mm": 17.510678129583084,
+    "tip_rms_mm": 23.06627520119836,
+    "frog_max_mm": 68.05594368918874,
+    "tip_max_mm": 69.38563203738299,
+    "score_mm": 20.47775500653426,
+    "rows": 501
+  },
+  "best_params": {
+    "kp_scale": 2.8616207310486748,
+    "kd_scale": 0.3078408113395958,
+    "preview_s": 0.02239522339962885
+  },
+  "best": {
+    "frog_rms_mm": 2.913147550260486,
+    "tip_rms_mm": 3.224085595183957,
+    "frog_max_mm": 3.6500953992665766,
+    "tip_max_mm": 5.437746278475467,
+    "score_mm": 3.0725524059535068,
+    "rows": 501
+  },
+  "score_improvement_pct": 84.99565794701087,
+  "frog_improvement_pct": 83.36359375289456,
+  "note": "In-sample optimization on first eight seconds by default; no claim of transfer. Preview uses future samples of known offline script. No contact or sound simulation."
+}

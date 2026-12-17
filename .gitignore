@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv*/
+mujoco_menagerie/
+co-tracker/
+generated/
+data/DataMocap_Player.csv
+data/sound_player.wav
+*.app/

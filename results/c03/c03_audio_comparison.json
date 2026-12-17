@@ -1,0 +1,134 @@
+{
+  "experiment": "C03 audio comparison, source 8–16 s vs synthesized first 8 s",
+  "sample_frames": 500,
+  "stable_frames": 360,
+  "synth_reference_pitch_class_agreement": 0.866,
+  "synth_target_pitch_class_agreement": 0.866,
+  "synth_stable_target_pitch_class_agreement": 0.875,
+  "reference_segments": [
+    {
+      "relative_start_s": 0.0,
+      "relative_end_s": 1.552,
+      "note": "D3"
+    },
+    {
+      "relative_start_s": 1.552,
+      "relative_end_s": 2.176,
+      "note": "A3"
+    },
+    {
+      "relative_start_s": 2.176,
+      "relative_end_s": 3.76,
+      "note": "D3"
+    },
+    {
+      "relative_start_s": 3.76,
+      "relative_end_s": 4.768,
+      "note": "A3"
+    },
+    {
+      "relative_start_s": 4.768,
+      "relative_end_s": 5.968,
+      "note": "D3"
+    },
+    {
+      "relative_start_s": 5.968,
+      "relative_end_s": 6.96,
+      "note": "A3"
+    },
+    {
+      "relative_start_s": 6.96,
+      "relative_end_s": 8.0,
+      "note": "D3"
+    }
+  ],
+  "synth_segments": [
+    {
+      "relative_start_s": 0.0,
+      "relative_end_s": 1.536,
+      "note": "D3"
+    },
+    {
+      "relative_start_s": 1.536,
+      "relative_end_s": 2.176,
+      "note": "A3"
+    },
+    {
+      "relative_start_s": 2.176,
+      "relative_end_s": 3.76,
+      "note": "D3"
+    },
+    {
+      "relative_start_s": 3.76,
+      "relative_end_s": 4.768,
+      "note": "A3"
+    },
+    {
+      "relative_start_s": 4.768,
+      "relative_end_s": 5.952,
+      "note": "D3"
+    },
+    {
+      "relative_start_s": 5.952,
+      "relative_end_s": 8.0,
+      "note": "A3"
+    }
+  ],
+  "reference_synth_rms_correlation": 0.3850861296768786,
+  "robot_speed_synth_rms_correlation": 0.8757304859446545,
+  "robot_speed_reference_rms_correlation": 0.19236057651408658,
+  "harmonic_diagnostics": {
+    "D3": {
+      "reference_first_8_harmonic_energy_fraction": [
+        0.3382696007476826,
+        0.4217637302447763,
+        0.045207792416638914,
+        0.016812390950985513,
+        0.14068500791003583,
+        0.026663585345695635,
+        0.0025140341399629367,
+        0.008083858244222092
+      ],
+      "synthetic_first_8_harmonic_energy_fraction": [
+        0.0017461682025939876,
+        0.05119253077408848,
+        0.40620824352628165,
+        0.07828987471965412,
+        0.13748827577447467,
+        0.1646970121339925,
+        0.09394401358774566,
+        0.0664338812811688
+      ],
+      "reference_median_spectral_centroid_hz": 440.51201694730184,
+      "synthetic_median_spectral_centroid_hz": 934.5363453656976
+    },
+    "A3": {
+      "reference_first_8_harmonic_energy_fraction": [
+        0.8635220217044508,
+        0.045563780162757486,
+        0.07243350045078119,
+        0.01260057643754773,
+        0.003831163932090509,
+        0.000442652627240125,
+        0.000857043370398309,
+        0.0007492613147337652
+      ],
+      "synthetic_first_8_harmonic_energy_fraction": [
+        0.01252426446912241,
+        0.33806805492453657,
+        0.16889362953559842,
+        0.19312575382879316,
+        0.10044039921751004,
+        0.0752349666494901,
+        0.06936651065214422,
+        0.04234642072280502
+      ],
+      "reference_median_spectral_centroid_hz": 294.94675251882404,
+      "synthetic_median_spectral_centroid_hz": 953.4437517135127
+    }
+  },
+  "wav_warnings": [
+    "Reached EOF prematurely; finished at 749744 bytes, expected 749752 bytes from header."
+  ],
+  "limitations": "Constrained classifier and continuity prior; no manual score labels; shared harmonics cause ambiguity; correlations do not measure contact force."
+}

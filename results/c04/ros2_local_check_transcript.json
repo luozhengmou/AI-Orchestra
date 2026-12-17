@@ -1,0 +1,9 @@
+{
+  "source": "Transcribed from user terminal screenshot on 2026-12-17 (Australia/Sydney); not raw machine-generated report",
+  "environment": "Docker ros:jazzy-ros-base, network disabled, mounted project read-only",
+  "status": "ROS2_local_serialization_pass",
+  "waypoints": 961,
+  "serialized_bytes": 84716,
+  "published": false,
+  "limit": "Local serialize/deserialize verification only, not a ROS2 trajectory controller or physical robot test."
+}
