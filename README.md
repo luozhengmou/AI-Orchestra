@@ -31,7 +31,7 @@
 - C03 响度相关性：真人与合成 0.385；实际仿真机器人弓速与合成响度 0.876（相关性不是力测量）；末次换音分类歧义。
 - ROS2：位置轨迹消息可本地序列化及反序列化；无端到端控制器、无真实机械臂测试。
 
-[人话阶段报告](docs/phase-report-2026-12-17.md) · [决策与路线变更](docs/decision-log.md) · [复现指南](docs/reproducibility.md) · [数据来源与许可](data/README.md) · [归档文件校验清单](MANIFEST.tsv)
+[12 月 23 日设计讨论归档](docs/design-notes-2026-12-23.md) · [人话阶段报告](docs/phase-report-2026-12-17.md) · [决策与路线变更](docs/decision-log.md) · [复现指南](docs/reproducibility.md) · [数据来源与许可](data/README.md) · [归档文件校验清单](MANIFEST.tsv)
 
 ![C01 留出段优化对比](figures/C01_Holdout_Comparison.png)
 
